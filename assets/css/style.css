@@ -585,3 +585,8 @@ form[hidden], .notice[hidden] { display: none !important; }
 
 /* Forsidebilde (erstatter animasjonen) */
 .hero-bilde img { aspect-ratio: 16 / 9; object-fit: cover; box-shadow: 0 18px 40px rgba(28,20,22,.25); }
+/* Når bildet havner under teksten (smal skjerm), flytt det øverst */
+@media (max-width: 1015px) {
+  .hero-bilde { order: -1; }
+  .hero-inner:has(.hero-bilde) { padding-top: 32px; }
+}
