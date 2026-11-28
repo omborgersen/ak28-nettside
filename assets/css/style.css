@@ -295,7 +295,7 @@ p { margin: 0; }
 .photo-wide { width: 100%; height: auto; aspect-ratio: 16 / 7; object-fit: cover; border-radius: var(--radius); }
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 16px; }
 .person { padding: 24px; display: flex; flex-direction: column; gap: 6px; }
-.person .avatar { width: 56px; height: 56px; border-radius: 50%; background: var(--red-soft); color: var(--red-dark); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; font-size: 22px; margin-bottom: 8px; }
+.person .avatar { width: 104px; height: 104px; border-radius: 50%; background: var(--red-soft); color: var(--red-dark); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 800; font-size: 30px; margin-bottom: 8px; flex-shrink: 0; overflow: hidden; }
 .person .role { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); }
 .person .name { font-weight: 700; font-size: 18px; }
 .person a { font-size: 15px; }
@@ -590,3 +590,6 @@ form[hidden], .notice[hidden] { display: none !important; }
   .hero-bilde { order: -1; }
   .hero-inner:has(.hero-bilde) { padding-top: 32px; }
 }
+
+.person .avatar.har-bilde { background: var(--red-soft); }
+.person .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
