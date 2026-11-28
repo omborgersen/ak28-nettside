@@ -22,6 +22,16 @@
   },
   {
    "dag": "Mandag",
+   "fra": "16.00",
+   "til": "17.30",
+   "hall": "Gimlehallen",
+   "lag": [
+    "g2014"
+   ],
+   "tekst": "Gimletroll"
+  },
+  {
+   "dag": "Mandag",
    "fra": "17.00",
    "til": "18.00",
    "hall": "Odderneshallen",

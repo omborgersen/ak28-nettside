@@ -22,7 +22,8 @@ def main():
         grupper = {}
         for o in okter:
             k = (o['dag'], o['fra'], o['til'], bool(o.get('ekstra')))
-            grupper.setdefault(k, []).append(o['hall'] + (f" ({o['rom']})" if o.get('rom') else ''))
+            grupper.setdefault(k, []).append(o['hall'] + (f" ({o['rom']})" if o.get('rom') else '')
+                                          + (f" (sammen med {o['tekst']})" if o.get('tekst') else ''))
         deler = [f"{d} {f}–{t}, {' og '.join(h)}" + (' (ekstraøkt)' if e else '')
                  for (d, f, t, e), h in grupper.items()]
         l['trening'] = '. '.join(deler)
