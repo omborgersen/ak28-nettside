@@ -29,7 +29,7 @@
     return '<article class="card team">' + bilde +
       '<div class="team-body"><span class="pill" style="align-self:flex-start">' + esc(KAT[l.kategori]) + '</span>' +
       '<h2>' + esc(l.navn) + '</h2>' +
-      '<dl><dt>Alder</dt><dd>' + esc(l.alder) + '</dd><dt>Trenere</dt><dd>' + esc(l.trenere) + '</dd><dt>Trening</dt><dd>' + esc(l.trening) + '</dd></dl>' +
+      '<dl><dt>Alder</dt><dd>' + esc(l.alder) + '</dd><dt>Trenere</dt><dd>' + esc(l.trenere) + '</dd>' + (l.foreldrekontakter ? '<dt>Foreldrekontakt' + (/ og /.test(l.foreldrekontakter) ? 'er' : '') + '</dt><dd>' + esc(l.foreldrekontakter) + '</dd>' : '') + '<dt>Trening</dt><dd>' + esc(l.trening) + '</dd></dl>' +
       knapp + '</div></article>';
   }
 

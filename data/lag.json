@@ -9,7 +9,8 @@
       "trenere": "Kontakt: Annette, 901 50 889",
       "trening": "Torsdag 17.00–17.45, Gimlehallen",
       "bilde": "",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": ""
     },
     {
       "id": "j2020",
@@ -19,7 +20,8 @@
       "trenere": "Mette Ottesen, Didrik Ottesen og Monica Thortveit",
       "trening": "Mandag 17.00–18.00, Kongsgård skolesenter (gymsalen)",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Annette Stray"
     },
     {
       "id": "j2019",
@@ -29,7 +31,8 @@
       "trenere": "Magnus von Porat Fiane",
       "trening": "Mandag 17.00–18.00, Odderneshallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Svanhild Åsland og Susanne Løvdahl Skaar"
     },
     {
       "id": "j2018",
@@ -39,7 +42,8 @@
       "trenere": "Lynette Fuglestad Stallemo",
       "trening": "Tirsdag 14.30–16.00, Odderneshallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Lynette Fuglestad Stallemo"
     },
     {
       "id": "g2018",
@@ -49,7 +53,8 @@
       "trenere": "Frank Egeland",
       "trening": "Onsdag 16.00–17.00, Odderneshallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Jørn Thomas Moksness"
     },
     {
       "id": "j2017",
@@ -59,7 +64,8 @@
       "trenere": "Harald Torgersen og Geir Haugeland",
       "trening": "Torsdag 16.00–17.00, Badmintonhallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Helene Muggerud og May Anine Eide"
     },
     {
       "id": "g2017",
@@ -69,7 +75,8 @@
       "trenere": "Beate Benestad Vestergaard, Ingelill Pedersen og Marianne L. Furnes",
       "trening": "Tirsdag 17.00–18.00, Odderneshallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Carina Valeur"
     },
     {
       "id": "j2016",
@@ -79,7 +86,8 @@
       "bilde": "lag/j2016.jpg",
       "trenere": "Annette Stray, Carina Marcussen Lund, Ellen Sophie Noraas, Nils Vidar Gummedal og Simen Bak-Nordbø",
       "trening": "Torsdag 16.00–17.00, Odderneshallen. Fredag 16.00–17.00, Badmintonhallen",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "CH Daland og Hedda Lerdal"
     },
     {
       "id": "g2016",
@@ -89,7 +97,8 @@
       "trenere": "Idunn Sem",
       "trening": "Onsdag 17.00–18.00, Kongsgård skolesenter",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Idunn Sem"
     },
     {
       "id": "j2015",
@@ -99,7 +108,8 @@
       "bilde": "lag/j2015.jpg",
       "trenere": "Magnus von Porat Fiane og Geir Haugeland",
       "trening": "Tirsdag 18.00–19.00, Odderneshallen. Fredag 15.00–16.00, Badmintonhallen",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "Eldri Tofte, Oda Wie og Daniel Wie"
     },
     {
       "id": "j2014",
@@ -109,7 +119,8 @@
       "bilde": "lag/j2014.jpg",
       "trenere": "Monica Thortveit, Susanne Fuglestad og Morten Dalen",
       "trening": "Mandag 16.00–17.00, Odderneshallen og Badmintonhallen. Torsdag 18.30–19.30, Odderneshallen. Fredag 16.00–17.00, Odderneshallen (ekstraøkt)",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "Anne Haaland Simonsen, Carmen Kvannevig og Roy Falander"
     },
     {
       "id": "g2014",
@@ -119,7 +130,8 @@
       "bilde": "lag/g2014.jpg",
       "trenere": "Frank Egeland, Julie Ilebekk, Marianne L. Furnes og Ole Lunde-Borgersen",
       "trening": "Torsdag 17.00–18.30, Odderneshallen",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "Helén Rosvold Andersen"
     },
     {
       "id": "j2013",
@@ -129,7 +141,8 @@
       "bilde": "lag/j2013.jpg",
       "trenere": "Bjørn Stian Hellgren, Jarle Johannessen, Tommy Skjørtorp og Iselin Teigen Rognlid",
       "trening": "Tirsdag 15.00–17.00, Badmintonhallen. Fredag 17.00–18.30, Odderneshallen (ekstraøkt)",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "Hege Sannæss og Ingvild Formo"
     },
     {
       "id": "g2013",
@@ -139,7 +152,8 @@
       "trenere": "Brage Stening, Mikkel Hapnes, Lene Klingenberg og Tommy Jørgensen Mjåland. Lagleder: Stein Håvard Ugland",
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "lag/g2013.jpg",
-      "handball": "https://www.handball.no/system/kamper/lag/?lagid=439844"
+      "handball": "https://www.handball.no/system/kamper/lag/?lagid=439844",
+      "foreldrekontakter": "Janne Andersen"
     },
     {
       "id": "g2012",
@@ -149,7 +163,8 @@
       "trenere": "Brage Stening, Mikkel Hapnes, Lene Klingenberg og Tommy Jørgensen Mjåland",
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "",
-      "handball": "https://www.handball.no/system/kamper/lag/?lagid=710558"
+      "handball": "https://www.handball.no/system/kamper/lag/?lagid=710558",
+      "foreldrekontakter": "Oda Wie"
     },
     {
       "id": "j2011",
@@ -159,7 +174,8 @@
       "bilde": "lag/j2011.jpg",
       "trenere": "Ole Terje Kristensen og Merethe Johansen",
       "trening": "Onsdag 14.30–16.00, Odderneshallen. Torsdag 14.30–16.00, Odderneshallen",
-      "handball": ""
+      "handball": "",
+      "foreldrekontakter": "Merete Marcussen og Tine Nyberg"
     },
     {
       "id": "g2011",
@@ -169,7 +185,8 @@
       "trenere": "Kristine Lunde-Borgersen, Monica Svantesson og Fredrik Ihlen",
       "trening": "Mandag 18.00–19.00, Odderneshallen. Onsdag 17.00–18.30, Odderneshallen. Torsdag 19.30–20.30, Odderneshallen",
       "handball": "",
-      "bilde": ""
+      "bilde": "",
+      "foreldrekontakter": "Kristine Uglem"
     },
     {
       "id": "msr",
@@ -179,7 +196,8 @@
       "trenere": "Carl-Simon Sefanius Aulén og Ole Christian Hapnes",
       "trening": "Mandag 20.30–22.00, Odderneshallen. Onsdag 18.30–20.00, Odderneshallen. Torsdag 20.30–22.00, Marvikshallen",
       "bilde": "",
-      "handball": "https://www.handball.no/system/kamper/lag/?lagid=224009"
+      "handball": "https://www.handball.no/system/kamper/lag/?lagid=224009",
+      "foreldrekontakter": "Tobias Pedersen Lindheimsmo"
     },
     {
       "id": "ks2",
@@ -189,7 +207,8 @@
       "trenere": "Maren Hærum Mykland",
       "trening": "Tirsdag 19.00–20.30, Odderneshallen. Onsdag 20.00–22.00, Odderneshallen",
       "bilde": "",
-      "handball": "https://www.handball.no/system/kamper/lag/?lagid=453893"
+      "handball": "https://www.handball.no/system/kamper/lag/?lagid=453893",
+      "foreldrekontakter": "Thea Evenbye"
     }
   ]
 }
