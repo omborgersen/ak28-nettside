@@ -10,7 +10,8 @@
       "trening": "Torsdag 17.00–17.45, Gimlehallen",
       "bilde": "",
       "handball": "",
-      "foreldrekontakter": ""
+      "foreldrekontakter": "",
+      "kontakt": null
     },
     {
       "id": "j2020",
@@ -21,7 +22,12 @@
       "trening": "Mandag 17.00–18.00, Kongsgård skolesenter (gymsalen)",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Annette Stray"
+      "foreldrekontakter": "Annette Stray",
+      "kontakt": {
+        "navn": "Monica Thortveit",
+        "epost": "monica.thortveit@gmail.com",
+        "tlf": "+4740408053"
+      }
     },
     {
       "id": "j2019",
@@ -32,7 +38,12 @@
       "trening": "Mandag 17.00–18.00, Odderneshallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Svanhild Åsland og Susanne Løvdahl Skaar"
+      "foreldrekontakter": "Svanhild Åsland og Susanne Løvdahl Skaar",
+      "kontakt": {
+        "navn": "Magnus von Porat Fiane",
+        "epost": "magnus@ak28.no",
+        "tlf": "+4793207978"
+      }
     },
     {
       "id": "j2018",
@@ -43,7 +54,12 @@
       "trening": "Tirsdag 14.30–16.00, Odderneshallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Lynette Fuglestad Stallemo"
+      "foreldrekontakter": "Lynette Fuglestad Stallemo",
+      "kontakt": {
+        "navn": "Lynette Fuglestad Stallemo",
+        "epost": "lynette_fuglestad@hotmail.com",
+        "tlf": "+4795244481"
+      }
     },
     {
       "id": "g2018",
@@ -54,7 +70,12 @@
       "trening": "Onsdag 16.00–17.00, Odderneshallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Jørn Thomas Moksness"
+      "foreldrekontakter": "Jørn Thomas Moksness",
+      "kontakt": {
+        "navn": "Frank Egeland",
+        "epost": "frank.egeland@uia.no",
+        "tlf": "+4740221411"
+      }
     },
     {
       "id": "j2017",
@@ -65,7 +86,12 @@
       "trening": "Torsdag 16.00–17.00, Badmintonhallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Helene Muggerud og May Anine Eide"
+      "foreldrekontakter": "Helene Muggerud og May Anine Eide",
+      "kontakt": {
+        "navn": "Harald Torgersen",
+        "epost": "haraldtorgersen@gmail.com",
+        "tlf": "+4746663030"
+      }
     },
     {
       "id": "g2017",
@@ -76,7 +102,12 @@
       "trening": "Tirsdag 17.00–18.00, Odderneshallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Carina Valeur"
+      "foreldrekontakter": "Carina Valeur",
+      "kontakt": {
+        "navn": "Beate Benestad Vestergaard",
+        "epost": "beate.b.vestergaard@live.no",
+        "tlf": "+4797174185"
+      }
     },
     {
       "id": "j2016",
@@ -87,7 +118,12 @@
       "trenere": "Annette Stray, Carina Marcussen Lund, Ellen Sophie Noraas, Nils Vidar Gummedal og Simen Bak-Nordbø",
       "trening": "Torsdag 16.00–17.00, Odderneshallen. Fredag 16.00–17.00, Badmintonhallen",
       "handball": "",
-      "foreldrekontakter": "CH Daland og Hedda Lerdal"
+      "foreldrekontakter": "CH Daland og Hedda Lerdal",
+      "kontakt": {
+        "navn": "Annette Stray",
+        "epost": "annette@ak28.no",
+        "tlf": "+4790150889"
+      }
     },
     {
       "id": "g2016",
@@ -98,7 +134,12 @@
       "trening": "Onsdag 17.00–18.00, Kongsgård skolesenter",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Idunn Sem"
+      "foreldrekontakter": "Idunn Sem",
+      "kontakt": {
+        "navn": "Idunn Sem",
+        "epost": "idunn.sem@gmail.com",
+        "tlf": "+4793871274"
+      }
     },
     {
       "id": "j2015",
@@ -109,7 +150,12 @@
       "trenere": "Magnus von Porat Fiane og Geir Haugeland",
       "trening": "Tirsdag 18.00–19.00, Odderneshallen. Fredag 15.00–16.00, Badmintonhallen",
       "handball": "",
-      "foreldrekontakter": "Eldri Tofte, Oda Wie og Daniel Wie"
+      "foreldrekontakter": "Eldri Tofte, Oda Wie og Daniel Wie",
+      "kontakt": {
+        "navn": "Magnus von Porat Fiane",
+        "epost": "magnus@ak28.no",
+        "tlf": "+4793207978"
+      }
     },
     {
       "id": "j2014",
@@ -120,7 +166,12 @@
       "trenere": "Monica Thortveit, Susanne Fuglestad og Morten Dalen",
       "trening": "Mandag 16.00–17.00, Odderneshallen og Badmintonhallen. Torsdag 18.30–19.30, Odderneshallen. Fredag 16.00–17.00, Odderneshallen (ekstraøkt)",
       "handball": "",
-      "foreldrekontakter": "Anne Haaland Simonsen, Carmen Kvannevig og Roy Falander"
+      "foreldrekontakter": "Anne Haaland Simonsen, Carmen Kvannevig og Roy Falander",
+      "kontakt": {
+        "navn": "Monica Thortveit",
+        "epost": "monica.thortveit@gmail.com",
+        "tlf": "+4740408053"
+      }
     },
     {
       "id": "g2014",
@@ -131,7 +182,12 @@
       "trenere": "Frank Egeland, Julie Ilebekk, Marianne L. Furnes og Ole Lunde-Borgersen",
       "trening": "Mandag 16.00–17.30, Gimlehallen (sammen med Gimletroll). Torsdag 17.00–18.30, Odderneshallen",
       "handball": "",
-      "foreldrekontakter": "Helén Rosvold Andersen"
+      "foreldrekontakter": "Helén Rosvold Andersen",
+      "kontakt": {
+        "navn": "Frank Egeland",
+        "epost": "frank.egeland@uia.no",
+        "tlf": "+4740221411"
+      }
     },
     {
       "id": "j2013",
@@ -142,7 +198,12 @@
       "trenere": "Bjørn Stian Hellgren, Jarle Johannessen, Tommy Skjørtorp og Iselin Teigen Rognlid",
       "trening": "Tirsdag 15.00–17.00, Badmintonhallen. Fredag 17.00–18.30, Odderneshallen (ekstraøkt)",
       "handball": "",
-      "foreldrekontakter": "Hege Sannæss og Ingvild Formo"
+      "foreldrekontakter": "Hege Sannæss og Ingvild Formo",
+      "kontakt": {
+        "navn": "Bjørn Stian Hellgren",
+        "epost": "bjornstianh@gmail.com",
+        "tlf": "+4795494857"
+      }
     },
     {
       "id": "g2013",
@@ -153,7 +214,12 @@
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "lag/g2013.jpg",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=439844",
-      "foreldrekontakter": "Janne Andersen"
+      "foreldrekontakter": "Janne Andersen",
+      "kontakt": {
+        "navn": "Brage Stening",
+        "epost": "bragestening1@icloud.com",
+        "tlf": "+4792884163"
+      }
     },
     {
       "id": "g2012",
@@ -164,7 +230,12 @@
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=710558",
-      "foreldrekontakter": "Oda Wie"
+      "foreldrekontakter": "Oda Wie",
+      "kontakt": {
+        "navn": "Brage Stening",
+        "epost": "bragestening1@icloud.com",
+        "tlf": "+4792884163"
+      }
     },
     {
       "id": "j2011",
@@ -175,7 +246,12 @@
       "trenere": "Ole Terje Kristensen og Merethe Johansen",
       "trening": "Onsdag 14.30–16.00, Odderneshallen. Torsdag 14.30–16.00, Odderneshallen",
       "handball": "",
-      "foreldrekontakter": "Merete Marcussen og Tine Nyberg"
+      "foreldrekontakter": "Merete Marcussen og Tine Nyberg",
+      "kontakt": {
+        "navn": "Ole Terje Kristensen",
+        "epost": "otk@wannebo.no",
+        "tlf": "+4790931928"
+      }
     },
     {
       "id": "g2011",
@@ -186,7 +262,12 @@
       "trening": "Mandag 18.00–19.00, Odderneshallen. Onsdag 17.00–18.30, Odderneshallen. Torsdag 19.30–20.30, Odderneshallen",
       "handball": "",
       "bilde": "",
-      "foreldrekontakter": "Kristine Uglem"
+      "foreldrekontakter": "Kristine Uglem",
+      "kontakt": {
+        "navn": "Kristine Lunde-Borgersen",
+        "epost": "kikkilunde@hotmail.com",
+        "tlf": "+4792264689"
+      }
     },
     {
       "id": "msr",
@@ -197,7 +278,12 @@
       "trening": "Mandag 20.30–22.00, Odderneshallen. Onsdag 18.30–20.00, Odderneshallen. Torsdag 20.30–22.00, Marvikshallen",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=224009",
-      "foreldrekontakter": "Tobias Pedersen Lindheimsmo"
+      "foreldrekontakter": "Tobias Pedersen Lindheimsmo",
+      "kontakt": {
+        "navn": "Carl-Simon Sefanius Aulén",
+        "epost": "simon@krstopp.no",
+        "tlf": "+4748846550"
+      }
     },
     {
       "id": "ks2",
@@ -208,7 +294,12 @@
       "trening": "Tirsdag 19.00–20.30, Odderneshallen. Onsdag 20.00–22.00, Odderneshallen",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=453893",
-      "foreldrekontakter": "Thea Evenbye"
+      "foreldrekontakter": "Thea Evenbye",
+      "kontakt": {
+        "navn": "Maren Hærum Mykland",
+        "epost": "maren@ak28.no",
+        "tlf": "+4795144094"
+      }
     }
   ]
 }

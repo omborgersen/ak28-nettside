@@ -201,9 +201,10 @@ p { margin: 0; }
 .team .placeholder { flex-direction: column; gap: 8px; }
 .team-body { padding: 24px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
 .team h2 { font-size: 30px; font-weight: 700; }
-.team dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 15px; }
+.team dl { margin: 0; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 16px; font-size: 15px; }
 .team dt { color: var(--muted); }
-.team dd { margin: 0; }
+.team dd { margin: 0; min-width: 0; overflow-wrap: break-word; }
+@media (max-width: 420px) { .team dl { grid-template-columns: 1fr; gap: 0; } .team dt { margin-top: 8px; font-size: 13px; } .team dt:first-child { margin-top: 0; } }
 .team .btn { align-self: flex-start; margin-top: auto; min-height: 44px; padding: 10px 18px; font-size: 14px; background: var(--white); color: var(--red); border-color: var(--red); }
 .team .btn[aria-expanded="true"], .team .btn:hover { background: var(--red); color: var(--white); }
 .panel { scroll-margin-top: 110px; margin-bottom: 32px; border: 2px solid var(--red); overflow: hidden; }

@@ -18,6 +18,18 @@
     });
   }
 
+  function tlfVis(t) {
+    var n = String(t).replace(/^\+47/, '');
+    return n.length === 8 ? n.slice(0, 3) + ' ' + n.slice(3, 5) + ' ' + n.slice(5) : t;
+  }
+
+  function kontakt(k) {
+    if (!k) return '';
+    return '<dt>Kontakt</dt><dd>' + esc(k.navn) +
+      (k.tlf ? '<br><a href="tel:' + esc(k.tlf) + '">' + esc(tlfVis(k.tlf)) + '</a>' : '') +
+      (k.epost ? '<br><a href="mailto:' + esc(k.epost) + '">' + esc(k.epost) + '</a>' : '') + '</dd>';
+  }
+
   function kort(l) {
     var bilde = l.bilde
       ? '<img src="assets/img/' + esc(l.bilde) + '" alt="Lagbilde av ' + esc(l.navn) + '" loading="lazy">'
@@ -29,7 +41,7 @@
     return '<article class="card team">' + bilde +
       '<div class="team-body"><span class="pill" style="align-self:flex-start">' + esc(KAT[l.kategori]) + '</span>' +
       '<h2>' + esc(l.navn) + '</h2>' +
-      '<dl><dt>Alder</dt><dd>' + esc(l.alder) + '</dd><dt>Trenere</dt><dd>' + esc(l.trenere) + '</dd>' + (l.foreldrekontakter ? '<dt>Foreldrekontakt' + (/ og /.test(l.foreldrekontakter) ? 'er' : '') + '</dt><dd>' + esc(l.foreldrekontakter) + '</dd>' : '') + '<dt>Trening</dt><dd>' + esc(l.trening) + '</dd></dl>' +
+      '<dl><dt>Alder</dt><dd>' + esc(l.alder) + '</dd><dt>Trenere</dt><dd>' + esc(l.trenere) + '</dd>' + (l.foreldrekontakter ? '<dt>Foreldrekontakt' + (/ og /.test(l.foreldrekontakter) ? 'er' : '') + '</dt><dd>' + esc(l.foreldrekontakter) + '</dd>' : '') + '<dt>Trening</dt><dd>' + esc(l.trening) + '</dd>' + kontakt(l.kontakt) + '</dl>' +
       knapp + '</div></article>';
   }
 
