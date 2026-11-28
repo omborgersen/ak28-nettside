@@ -26,7 +26,7 @@
       "kategori": "barn",
       "navn": "Jenter 2019",
       "alder": "Født 2019",
-      "trenere": "Hovedtrener: Magnus von Porat Fiane",
+      "trenere": "Trener: Magnus von Porat Fiane",
       "trening": "Mandag 17.00–18.00, Odderneshallen",
       "handball": "",
       "bilde": ""
@@ -36,7 +36,7 @@
       "kategori": "barn",
       "navn": "Jenter 2018",
       "alder": "Født 2018",
-      "trenere": "Hovedtrener: Lynette Fuglestad Stallemo",
+      "trenere": "Trener: Lynette Fuglestad Stallemo",
       "trening": "Tirsdag 14.30–16.00, Odderneshallen",
       "handball": "",
       "bilde": ""
@@ -46,7 +46,7 @@
       "kategori": "barn",
       "navn": "Gutter 2018",
       "alder": "Født 2018",
-      "trenere": "Hovedtrener: Frank Egeland",
+      "trenere": "Trener: Frank Egeland",
       "trening": "Onsdag 16.00–17.00, Odderneshallen",
       "handball": "",
       "bilde": ""
@@ -56,7 +56,7 @@
       "kategori": "barn",
       "navn": "Jenter 2017",
       "alder": "Født 2017",
-      "trenere": "Hovedtrener: Harald Torgersen. Trener: Geir Haugeland",
+      "trenere": "Trenere: Harald Torgersen og Geir Haugeland",
       "trening": "Torsdag 16.00–17.00, Badmintonhallen",
       "handball": "",
       "bilde": ""
@@ -86,7 +86,7 @@
       "kategori": "barn",
       "navn": "Gutter 2016",
       "alder": "Født 2016",
-      "trenere": "Hovedtrener: Idunn Sem",
+      "trenere": "Trener: Idunn Sem",
       "trening": "Onsdag 17.00–18.00, Kongsgård skolesenter",
       "handball": "",
       "bilde": ""
@@ -97,7 +97,7 @@
       "navn": "Jenter 2015",
       "alder": "Født 2015",
       "bilde": "lag/j2015.jpg",
-      "trenere": "Hovedtrener: Magnus von Porat Fiane. Trener: Geir Haugeland",
+      "trenere": "Trenere: Magnus von Porat Fiane og Geir Haugeland",
       "trening": "Tirsdag 18.00–19.00, Odderneshallen. Fredag 15.00–16.00, Badmintonhallen",
       "handball": ""
     },
@@ -107,7 +107,7 @@
       "navn": "Jenter 2014",
       "alder": "Født 2014",
       "bilde": "lag/j2014.jpg",
-      "trenere": "Hovedtrenere: Monica Thortveit og Susanne Fuglestad. Trener: Morten Dalen",
+      "trenere": "Trenere: Monica Thortveit, Susanne Fuglestad og Morten Dalen",
       "trening": "Mandag 16.00–17.00, Odderneshallen og Badmintonhallen. Torsdag 18.30–19.30, Odderneshallen. Fredag 16.00–17.00, Odderneshallen (ekstraøkt)",
       "handball": ""
     },
@@ -117,7 +117,7 @@
       "navn": "Gutter 2014",
       "alder": "Født 2014",
       "bilde": "lag/g2014.jpg",
-      "trenere": "Hovedtrener: Frank Egeland. Trenere: Julie Ilebekk, Marianne L. Furnes og Ole Lunde-Borgersen",
+      "trenere": "Trenere: Frank Egeland, Julie Ilebekk, Marianne L. Furnes og Ole Lunde-Borgersen",
       "trening": "Torsdag 17.00–18.30, Odderneshallen",
       "handball": ""
     },
@@ -127,7 +127,7 @@
       "navn": "Jenter 2013",
       "alder": "Født 2013",
       "bilde": "lag/j2013.jpg",
-      "trenere": "Hovedtrenere: Bjørn Stian Hellgren, Jarle Johannessen og Tommy Skjørtorp. Assistenttrener: Iselin Teigen Rognlid",
+      "trenere": "Trenere: Bjørn Stian Hellgren, Jarle Johannessen, Tommy Skjørtorp og Iselin Teigen Rognlid",
       "trening": "Tirsdag 15.00–17.00, Badmintonhallen. Fredag 17.00–18.30, Odderneshallen (ekstraøkt)",
       "handball": ""
     },
@@ -136,7 +136,7 @@
       "kategori": "ungdom",
       "navn": "Gutter 2013",
       "alder": "Født 2013",
-      "trenere": "Hovedtrenere: Brage Stening og Mikkel Hapnes. Assistenttrenere: Lene Klingenberg og Tommy Jørgensen Mjåland. Lagleder: Stein Håvard Ugland",
+      "trenere": "Trenere: Brage Stening, Mikkel Hapnes, Lene Klingenberg og Tommy Jørgensen Mjåland. Lagleder: Stein Håvard Ugland",
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "lag/g2013.jpg",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=439844"
@@ -146,7 +146,7 @@
       "kategori": "ungdom",
       "navn": "Gutter 2012",
       "alder": "Født 2012",
-      "trenere": "Hovedtrenere: Brage Stening og Mikkel Hapnes. Assistenttrenere: Lene Klingenberg og Tommy Jørgensen Mjåland",
+      "trenere": "Trenere: Brage Stening, Mikkel Hapnes, Lene Klingenberg og Tommy Jørgensen Mjåland",
       "trening": "Mandag 19.00–20.30, Odderneshallen. Tirsdag 16.00–17.00, Odderneshallen. Fredag 14.30–16.00, Odderneshallen (ekstraøkt)",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=710558"
@@ -157,7 +157,7 @@
       "navn": "Jenter 2011",
       "alder": "Født 2011",
       "bilde": "lag/j2011.jpg",
-      "trenere": "Hovedtrener: Ole Terje Kristensen. Assistenttrener: Merethe Johansen",
+      "trenere": "Trenere: Ole Terje Kristensen og Merethe Johansen",
       "trening": "Onsdag 14.30–16.00, Odderneshallen. Torsdag 14.30–16.00, Odderneshallen",
       "handball": ""
     },
@@ -166,7 +166,7 @@
       "kategori": "ungdom",
       "navn": "Gutter 2011",
       "alder": "Født 2011",
-      "trenere": "Hovedtrenere: Kristine Lunde-Borgersen og Monica Svantesson. Trener: Fredrik Ihlen",
+      "trenere": "Trenere: Kristine Lunde-Borgersen, Monica Svantesson og Fredrik Ihlen",
       "trening": "Mandag 18.00–19.00, Odderneshallen. Onsdag 17.00–18.30, Odderneshallen. Torsdag 19.30–20.30, Odderneshallen",
       "handball": "",
       "bilde": ""
@@ -176,7 +176,7 @@
       "kategori": "senior",
       "navn": "Menn senior",
       "alder": "Senior · 2. divisjon",
-      "trenere": "Hovedtrener: Carl-Simon Sefanius Aulén. Trener: Ole Christian Hapnes",
+      "trenere": "Trenere: Carl-Simon Sefanius Aulén og Ole Christian Hapnes",
       "trening": "Mandag 20.30–22.00, Odderneshallen. Onsdag 18.30–20.00, Odderneshallen. Torsdag 20.30–22.00, Marvikshallen",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=224009"
@@ -186,7 +186,7 @@
       "kategori": "senior",
       "navn": "Kvinner senior 2",
       "alder": "Senior · 4. divisjon",
-      "trenere": "Hovedtrener: Maren Hærum Mykland",
+      "trenere": "Trener: Maren Hærum Mykland",
       "trening": "Tirsdag 19.00–20.30, Odderneshallen. Onsdag 20.00–22.00, Odderneshallen",
       "bilde": "",
       "handball": "https://www.handball.no/system/kamper/lag/?lagid=453893"
