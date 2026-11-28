@@ -608,3 +608,13 @@ form[hidden], .notice[hidden] { display: none !important; }
 .fb-glem-wrap { margin: 0; padding: 0 20px; font-size: 13px; }
 .fb-glem-wrap a:not([hidden]) { display: inline-block; padding: 12px 0; }
 @media (max-width: 900px) { .fb-seksjon { grid-template-columns: 1fr; gap: 28px; } }
+
+/* Sportslig utvalg: ansvar per alderstrinn */
+.ansvar { margin-top: 64px; }
+.ansvar-ingress { max-width: 720px; margin: 16px 0 28px; font-size: 17px; line-height: 1.6; }
+.ansvar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.ansvar-kort { padding: 24px; }
+.ansvar-kort h3 { font-family: var(--display); font-size: 30px; text-transform: uppercase; color: var(--red); margin: 0 0 12px; line-height: 1; }
+.ansvar-kort ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.ansvar-kort li { display: flex; flex-direction: column; gap: 2px; }
+.ansvar-kort .name { font-weight: 700; }
