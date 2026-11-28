@@ -582,3 +582,6 @@ a.sponsor:hover { border-color: var(--red); box-shadow: 0 6px 18px rgba(28,20,22
 .skjema-status.feil { background: #FFF1F0; border: 1px solid #F3B8B3; color: var(--ink); }
 .skjema-status .btn { display: flex; width: fit-content; margin-top: 12px; }
 form[hidden], .notice[hidden] { display: none !important; }
+
+/* Forsidebilde (erstatter animasjonen) */
+.hero-bilde img { aspect-ratio: 16 / 9; object-fit: cover; box-shadow: 0 18px 40px rgba(28,20,22,.25); }
