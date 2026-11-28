@@ -593,3 +593,18 @@ form[hidden], .notice[hidden] { display: none !important; }
 
 .person .avatar.har-bilde { background: var(--red-soft); }
 .person .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Facebook-seksjon på forsiden */
+.fb-seksjon { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 48px; align-items: start; }
+.fb-tekst { display: flex; flex-direction: column; gap: 16px; }
+.fb-tekst .eyebrow { color: var(--red); }
+.fb-knapper { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.fb-boks { padding: 0; overflow: hidden; }
+.fb-plass { min-height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 40px 28px; text-align: center; background: var(--red-soft); }
+.fb-plass p { margin: 0; max-width: 380px; }
+.fb-plass.lastet { padding: 0; background: var(--white); min-height: 0; display: block; }
+.fb-plass iframe { display: block; margin: 0 auto; }
+.fb-ikon { width: 48px; height: 48px; fill: var(--red); stroke: none; }
+.fb-glem-wrap { margin: 0; padding: 0 20px; font-size: 13px; }
+.fb-glem-wrap a:not([hidden]) { display: inline-block; padding: 12px 0; }
+@media (max-width: 900px) { .fb-seksjon { grid-template-columns: 1fr; gap: 28px; } }
