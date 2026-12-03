@@ -4,6 +4,15 @@
  "okter": [
   {
    "dag": "Mandag",
+   "fra": "15.00",
+   "til": "16.00",
+   "hall": "Odderneshallen",
+   "lag": [
+    "g2016"
+   ]
+  },
+  {
+   "dag": "Mandag",
    "fra": "16.00",
    "til": "17.00",
    "hall": "Odderneshallen",
