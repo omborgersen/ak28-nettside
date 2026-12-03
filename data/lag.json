@@ -131,11 +131,15 @@
       "navn": "Gutter 2016",
       "alder": "Født 2016",
       "trenere": "Helge Bjorvand",
-      "trening": "Mandag 15.00–16.00, Odderneshallen. Onsdag 17.00–18.00, Kongsgård skolesenter",
+      "trening": "Mandag 15.00–16.00, Odderneshallen",
       "handball": "",
       "bilde": "",
       "foreldrekontakter": "Idunn Sem",
-      "kontakt": null
+      "kontakt": {
+        "navn": "Idunn Sem",
+        "epost": "idunn.sem@gmail.com",
+        "tlf": "+4793871274"
+      }
     },
     {
       "id": "j2015",
