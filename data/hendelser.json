@@ -85,6 +85,21 @@
       "dato": "2026-12-11",
       "bare_maaned": false,
       "kategori": "Klubbliv"
+    },
+    {
+      "tittel": "Åpent klubbhus: Norge–Romania på storskjerm",
+      "dato": "2026-12-04",
+      "bare_maaned": false,
+      "kategori": "Klubbliv",
+      "beskrivelse": "EM-kamp på storskjerm i klubbhuset. Bordtennis, kortspill, lek i hallen og kiosk.",
+      "lenke": "nyhet-2026-12-04-apent-klubbhus"
+    },
+    {
+      "tittel": "Åpent klubbhus: Norge–Sveits på storskjerm",
+      "dato": "2026-12-06",
+      "bare_maaned": false,
+      "kategori": "Klubbliv",
+      "beskrivelse": "EM-kamp på storskjerm i klubbhuset kl. 21.00. Bordtennis, kortspill, lek i hallen og kiosk."
     }
   ]
 }
