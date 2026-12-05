@@ -34,7 +34,7 @@
       "kategori": "barn",
       "navn": "Jenter 2019",
       "alder": "Født 2019",
-      "trenere": "Magnus von Porat Fiane",
+      "trenere": "Olav Nordanå og Andreas Røsstad",
       "trening": "Mandag 17.00–18.00, Odderneshallen",
       "handball": "",
       "bilde": "",
@@ -50,12 +50,16 @@
       "kategori": "barn",
       "navn": "Gutter 2019",
       "alder": "Født 2019",
-      "trenere": "Kommer snart",
+      "trenere": "Magnus von Porat Fiane og Silje Wilhelmsen",
       "trening": "Mandag 17.00–18.00, Odderneshallen",
       "handball": "",
       "bilde": "",
       "foreldrekontakter": "Svanhild Åsland",
-      "kontakt": null
+      "kontakt": {
+        "navn": "Magnus von Porat Fiane",
+        "epost": "magnus@ak28.no",
+        "tlf": "+4793207978"
+      }
     },
     {
       "id": "j2018",
