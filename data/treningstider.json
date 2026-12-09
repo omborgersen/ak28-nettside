@@ -23,15 +23,6 @@
   {
    "dag": "Mandag",
    "fra": "16.00",
-   "til": "17.00",
-   "hall": "Badmintonhallen",
-   "lag": [
-    "j2014"
-   ]
-  },
-  {
-   "dag": "Mandag",
-   "fra": "16.00",
    "til": "17.30",
    "hall": "Gimlehallen",
    "lag": [
@@ -314,16 +305,6 @@
    "lag": [
     "j2016"
    ]
-  },
-  {
-   "dag": "Fredag",
-   "fra": "17.00",
-   "til": "18.30",
-   "hall": "Odderneshallen",
-   "lag": [
-    "j2013"
-   ],
-   "ekstra": true
   },
   {
    "dag": "Fredag",
