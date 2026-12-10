@@ -8,7 +8,7 @@ bildetekst: "Skisseforslag til hvordan fasaden på Agder Arena kan se ut.
 ingress: Styreleder Ole Lunde-Borgersen har sammen med fire andre håndballedere
   i Kristiansand skrevet et leserinnlegg i Fædrelandsvennen om hvorfor byen
   trenger Agder Arena.
-fremhevet: true
+fremhevet: false
 publisert: true
 ---
 Innlegget, «Agder Arena er en investering i neste generasjon», sto på trykk i Fædrelandsvennen 20. november. Bak det står ledere fra IK Gimletroll, KIF Håndball, AK28, Lund Håndballklubb og Norges Håndballforbund Region SørVest.
