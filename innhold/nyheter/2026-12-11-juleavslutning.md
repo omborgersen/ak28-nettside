@@ -5,7 +5,7 @@ kategori: Klubbliv
 bilde: assets/img/nyheter/juleavslutning-hallen.jpg
 bildetekst: Full aktivitet i Odderneshallen under intern-cupen på juleavslutningen.
 ingress: Rundt 150 spillere, i tillegg til trenere, foreldre og søsken, fylte Odderneshallen, Badmintonhallen og klubbhuset til juleavslutning for hele AK28. Kvelden bød på intern-cup, mat, kiosk, julegavehandel og trekning i et julelotteri som satte ny rekord.
-fremhevet: false
+fremhevet: true
 publisert: true
 ---
 Fredag ettermiddag og kveld var det juleavslutning for hele AK28. Trekningen av julelotteriet ble flyttet til denne dagen, slik at alle lagene i klubben kunne være med på intern-cupen. Det ble spilt i både Odderneshallen og Badmintonhallen. Rundt 150 spillere deltok, og med trenere, foreldre og søsken var det fullt hus.
