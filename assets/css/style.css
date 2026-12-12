@@ -618,3 +618,14 @@ form[hidden], .notice[hidden] { display: none !important; }
 .ansvar-kort ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .ansvar-kort li { display: flex; flex-direction: column; gap: 2px; }
 .ansvar-kort .name { font-weight: 700; }
+
+/* Byttebutikken */
+.page-hero .bb-slagord { font-family: var(--display); font-weight: 800; font-size: clamp(1.6rem, 4vw, 2.4rem); line-height: 1.05; text-transform: uppercase; color: var(--white); margin: 0; max-width: none; }
+.bb-snart { display: flex; gap: 28px; align-items: flex-start; padding: 36px; border: 2px dashed var(--line-strong); }
+.bb-snart > div:last-child { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.bb-snart p { margin: 0; max-width: 680px; font-size: 17px; line-height: 1.6; }
+.bb-snart-ikon { width: 88px; height: 88px; border-radius: 24px; background: var(--red-soft); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.bb-snart-ikon svg { width: 52px; height: 52px; fill: var(--red); }
+.bb-regler { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 40px; align-items: start; }
+.bb-liste { margin: 16px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.5; }
+@media (max-width: 860px) { .bb-regler { grid-template-columns: 1fr; } .bb-snart { flex-direction: column; padding: 24px; } .bb-snart-ikon { width: 64px; height: 64px; } }
