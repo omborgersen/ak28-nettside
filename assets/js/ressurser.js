@@ -4,7 +4,7 @@
   var filter = document.getElementById('res-filter');
   if (!liste) return;
   var GRUPPER = ['Alle', 'Trenere', 'Foreldre', 'Spillere'];
-  var REKKEFOLGE = ['Planer og strategi', 'Instrukser og rutiner', 'Veiledninger', 'Skjemaer'];
+  var REKKEFOLGE = ['Lover og vedtekter', 'Planer og strategi', 'Instrukser og rutiner', 'Veiledninger', 'Skjemaer'];
   var valgt = 'Alle', data = [];
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function href(u) { u = String(u || '').trim(); return u.replace(/\.html(?=$|[?#])/, ''); }

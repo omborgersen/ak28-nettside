@@ -125,7 +125,7 @@ content:
             label: Kategori
             type: select
             options:
-              values: [Planer og strategi, Instrukser og rutiner, Veiledninger, Skjemaer]
+              values: [Lover og vedtekter, Planer og strategi, Instrukser og rutiner, Veiledninger, Skjemaer]
           - name: malgruppe
             label: Målgruppe
             type: select

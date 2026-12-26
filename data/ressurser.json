@@ -1,10 +1,27 @@
 {
   "ressurser": [
     {
+      "tittel": "Lov for AK28",
+      "beskrivelse": "Klubbens vedtekter: formål, organisering, årsmøtet, styret, sikringsfond og regler for klubbhuset. Bygger på NIFs lovnorm for idrettslag.",
+      "kategori": "Lover og vedtekter",
+      "malgruppe": [
+        "Trenere",
+        "Foreldre",
+        "Spillere"
+      ],
+      "lenke": "",
+      "fil": "assets/dokumenter/lov-for-ak28.pdf",
+      "oppdatert": "2026-03-23"
+    },
+    {
       "tittel": "Klubbstrategi 2026–2029",
       "beskrivelse": "Visjon, samfunnsoppdrag og de fem innsatsområdene som styrer klubbens arbeid de neste årene.",
       "kategori": "Planer og strategi",
-      "malgruppe": ["Trenere", "Foreldre", "Spillere"],
+      "malgruppe": [
+        "Trenere",
+        "Foreldre",
+        "Spillere"
+      ],
       "lenke": "klubbstrategi",
       "fil": "assets/dokumenter/klubbstrategi-2026-2029.pdf",
       "oppdatert": ""
@@ -13,7 +30,11 @@
       "tittel": "Sportsplan",
       "beskrivelse": "Den sportslige røde tråden fra barneidrett til senior, verdier og vettregler, og hospiteringsreglement.",
       "kategori": "Planer og strategi",
-      "malgruppe": ["Trenere", "Foreldre", "Spillere"],
+      "malgruppe": [
+        "Trenere",
+        "Foreldre",
+        "Spillere"
+      ],
       "lenke": "sportsplan",
       "fil": "",
       "oppdatert": "2026-03-23"
@@ -22,7 +43,10 @@
       "tittel": "Klubbhåndbok",
       "beskrivelse": "Hvordan klubben er organisert, roller og ansvar, rutiner og retningslinjer for trenere, lagledere og foreldre.",
       "kategori": "Instrukser og rutiner",
-      "malgruppe": ["Trenere", "Foreldre"],
+      "malgruppe": [
+        "Trenere",
+        "Foreldre"
+      ],
       "lenke": "klubbhandbok",
       "fil": "",
       "oppdatert": "2026-03-23"
