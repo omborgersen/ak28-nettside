@@ -103,3 +103,48 @@ content:
             label: Lenke (valgfritt)
             description: F.eks. cup-2027.html eller en full nettadresse.
             type: string
+  - name: ressurser
+    label: Ressurser
+    type: file
+    path: data/ressurser.json
+    format: json
+    fields:
+      - name: ressurser
+        label: Dokumenter
+        type: object
+        list: true
+        fields:
+          - name: tittel
+            label: Tittel
+            type: string
+            required: true
+          - name: beskrivelse
+            label: Kort beskrivelse
+            type: text
+          - name: kategori
+            label: Kategori
+            type: select
+            options:
+              values: [Planer og strategi, Instrukser og rutiner, Veiledninger, Skjemaer]
+          - name: malgruppe
+            label: Målgruppe
+            type: select
+            options:
+              multiple: true
+              values: [Trenere, Foreldre, Spillere]
+          - name: lenke
+            label: Lenke til side på nettsiden (valgfritt)
+            description: For eksempel «sportsplan». La stå tom hvis dokumentet bare er en PDF.
+            type: string
+          - name: fil
+            label: PDF (valgfritt)
+            description: Ikke last opp dokumenter med personopplysninger – nettsiden er åpen for alle.
+            type: file
+            options:
+              path: assets/dokumenter
+          - name: oppdatert
+            label: Sist oppdatert (valgfritt)
+            type: date
+            default: ""
+            options:
+              format: yyyy-MM-dd
